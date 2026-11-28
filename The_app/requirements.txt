@@ -1,0 +1,12 @@
+# Pinned to the EXACT versions that produced model_v3 (see model_v3/model_info.json).
+# scaler.pkl was created by scikit-learn 1.8.0; loading it under a different version raises
+# InconsistentVersionWarning and is not guaranteed to give identical predictions.
+# model_info.json does not record pandas, so that pin comes from the build environment
+# (miniconda, Python 3.13.12). The app itself uses stdlib urllib, not requests.
+# Re-run `python app/test_pipeline.py` after any version bump.
+streamlit==1.59.2
+tensorflow-cpu==2.21.0
+scikit-learn==1.8.0
+numpy==2.1.3
+pandas==2.3.3
+joblib==1.5.3

@@ -1,0 +1,34 @@
+{
+  "_source": "Transcribed from the executed output of cell 14 of 'cnn_final 1.ipynb' (run 2026-11-28, seed 42). TODO: have the notebook's export cell write this file directly so it cannot drift from the model.",
+  "model_version": "v3",
+  "threshold": 0.39,
+  "seed": 42,
+  "seed_note": "Single seed. Across five seeds the accuracy spread is about +/-1%, so quote 'approximately 82%'.",
+  "test_days": 541,
+  "test_rain_rate_percent": 74.3,
+  "training_label_rate_percent": 70.1,
+  "cnn": {
+    "accuracy": 81.701,
+    "rain_f1": 0.882,
+    "balanced_accuracy": 71.684,
+    "dry_recall": 51.079,
+    "rain_precision": 0.845,
+    "roc_auc": 88.133
+  },
+  "lstm": {
+    "accuracy": 81.885,
+    "rain_f1": 0.878,
+    "balanced_accuracy": 76.044,
+    "dry_recall": 64.029,
+    "rain_precision": 0.876,
+    "roc_auc": 87.641
+  },
+  "baselines": {
+    "always_rain": {"accuracy": 74.307, "rain_f1": 0.853, "balanced_accuracy": 50.0},
+    "same_as_today": {"accuracy": 73.198, "rain_f1": 0.820, "balanced_accuracy": 64.786}
+  },
+  "confusion_matrix": {
+    "note": "rows = actual, columns = predicted; order [no rain, rain]",
+    "rows": [[71, 68], [31, 371]]
+  }
+}
